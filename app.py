@@ -1,8 +1,9 @@
+import os
+import numpy as np 
 from flask import Flask, render_template, jsonify, request, Response
 from microgrid import simulate_microgrid
 import json
 from datetime import datetime
-import os
 from groq import Groq
 
 client = Groq(api_key=os.getenv("GROQ_API_KEY"))
